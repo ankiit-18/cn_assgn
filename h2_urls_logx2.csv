@@ -1,0 +1,163 @@
+Timestamp,Domain,Resolution_Mode,DNS_Server_IP,Step,Response_or_Referral,RTT_to_server,Total_Resolution_Time,Cache_Status
+2025-10-26 16:15:45,wpad,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:15:45,wpad,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:15:45,wpad,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:15:45,wpad,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:15:45,likeminded.ca,Recursive,10.0.0.5,Root/TLD/Authoritative,198.100.154.154,0.0200,0.0200,MISS
+2025-10-26 16:15:45,alltransport.ru,Recursive,10.0.0.5,Root/TLD/Authoritative,141.8.192.214,0.7502,0.7502,MISS
+2025-10-26 16:15:46,brown.edu,Recursive,10.0.0.5,Root/TLD/Authoritative,128.148.252.151,0.3107,0.3108,MISS
+2025-10-26 16:15:46,fauzanalfi.com,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:15:46,supreetsethi.net,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:15:46,gucenmez.com,Recursive,10.0.0.5,Root/TLD/Authoritative,104.21.39.228,0.0246,0.0246,MISS
+2025-10-26 16:15:46,seedy.dk,Recursive,10.0.0.5,Root/TLD/Authoritative,93.191.156.22,0.0162,0.0162,MISS
+2025-10-26 16:15:46,51cdngo.com,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:15:47,simple-health-reports.com,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:15:47,hivelocitymedia.com,Recursive,10.0.0.5,Root/TLD/Authoritative,104.21.1.224,0.0207,0.0207,MISS
+2025-10-26 16:15:47,jabeye.org,Recursive,10.0.0.5,Root/TLD/Authoritative,173.236.216.220,0.2653,0.2653,MISS
+2025-10-26 16:15:48,ticketbis.com,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:15:48,cellularfactory.com,Recursive,10.0.0.5,Root/TLD/Authoritative,208.91.197.27,0.0149,0.0149,MISS
+2025-10-26 16:15:48,tsksv.ru,Recursive,10.0.0.5,Root/TLD/Authoritative,91.199.149.117,0.4150,0.4150,MISS
+2025-10-26 16:15:48,wpad,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:15:48,wpad,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:15:48,wpad,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:15:48,wpad,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:15:48,gaybodyblog.com,Recursive,10.0.0.5,Root/TLD/Authoritative,148.72.167.158,0.0207,0.0207,MISS
+2025-10-26 16:15:48,wpad,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:15:48,wpad,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:15:48,wpad,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:15:48,wpad,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:15:48,datadikdki.net,Recursive,10.0.0.5,Root/TLD/Authoritative,172.67.171.27,0.0258,0.0259,MISS
+2025-10-26 16:15:48,mumphi.de,Recursive,10.0.0.5,Root/TLD/Authoritative,87.106.48.102,0.0138,0.0139,MISS
+2025-10-26 16:15:48,gmxwnlajnl,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:15:48,djoncbjcmv,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:15:48,mptrmkwart,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:15:48,djoncbjcmv,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:15:48,gmxwnlajnl,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:15:48,mptrmkwart,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:15:48,brfone.com,Recursive,10.0.0.5,Root/TLD/Authoritative,13.223.25.84,0.0176,0.0176,MISS
+2025-10-26 16:15:48,newpages2u.com,Recursive,10.0.0.5,Root/TLD/Authoritative,110.74.174.131,0.1571,0.1571,MISS
+2025-10-26 16:15:48,bigjournalism.com,Recursive,10.0.0.5,Root/TLD/Authoritative,104.21.75.65,0.0849,0.0850,MISS
+2025-10-26 16:15:49,congsoxanh.com,Recursive,10.0.0.5,Root/TLD/Authoritative,104.21.64.129,0.0246,0.0247,MISS
+2025-10-26 16:15:49,visualtap.com,Recursive,10.0.0.5,Root/TLD/Authoritative,52.20.84.62,0.0149,0.0150,MISS
+2025-10-26 16:15:49,oberoncompany.com,Recursive,10.0.0.5,Root/TLD/Authoritative,172.67.198.171,0.0192,0.0193,MISS
+2025-10-26 16:15:49,consejodentistas.org,Recursive,10.0.0.5,Root/TLD/Authoritative,213.151.115.236,0.4345,0.4346,MISS
+2025-10-26 16:15:49,k-dsl.de,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:15:49,asip.es,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:15:49,androgyn.org,Recursive,10.0.0.5,Root/TLD/Authoritative,217.160.0.127,0.6461,0.6461,MISS
+2025-10-26 16:15:50,panaceadream.com,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:15:50,hotel.ch,Recursive,10.0.0.5,Root/TLD/Authoritative,104.21.36.90,0.0301,0.0301,MISS
+2025-10-26 16:15:50,c3budiman.tk,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:15:50,obtscan.com,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:15:50,phoenix-music.ru,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:15:51,motiie.com,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:15:51,wpad,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:15:51,wpad,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:15:51,wpad,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:15:51,wpad,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:15:51,isilon,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:15:51,isilon,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:15:51,isilon,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:15:51,isilon,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:15:51,cncdesign.co.kr,Recursive,10.0.0.5,Root/TLD/Authoritative,175.126.62.41,0.6191,0.6191,MISS
+2025-10-26 16:15:52,udoo24.com,Recursive,10.0.0.5,Root/TLD/Authoritative,185.232.14.229,0.0305,0.0306,MISS
+2025-10-26 16:15:52,ljyelectronic.com,Recursive,10.0.0.5,Root/TLD/Authoritative,156.232.155.66,1.1132,1.1133,MISS
+2025-10-26 16:15:53,bek.ir,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:15:53,valerievandenbroek.nl,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:15:53,lacuentaperdida.org,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:15:53,alkoholiker-clan.de,Recursive,10.0.0.5,Root/TLD/Authoritative,78.46.86.91,0.3848,0.3849,MISS
+2025-10-26 16:15:54,doommovie.com,Recursive,10.0.0.5,Root/TLD/Authoritative,104.21.50.133,0.0257,0.0258,MISS
+2025-10-26 16:15:54,xqgcab.com,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:15:54,uanet.net,Recursive,10.0.0.5,Root/TLD/Authoritative,38.55.165.9,0.3188,0.3188,MISS
+2025-10-26 16:15:54,tomorrowsreflection.com,Recursive,10.0.0.5,Root/TLD/Authoritative,34.67.56.17,0.0853,0.0853,MISS
+2025-10-26 16:15:55,lighthouse.cc,Recursive,10.0.0.5,Root/TLD/Authoritative,192.110.166.196,0.0172,0.0172,MISS
+2025-10-26 16:15:55,7sports.jp,Recursive,10.0.0.5,Root/TLD/Authoritative,150.95.219.152,0.3083,0.3083,MISS
+2025-10-26 16:15:55,gamepsvita.com,Recursive,10.0.0.5,Root/TLD/Authoritative,172.67.145.175,0.0214,0.0214,MISS
+2025-10-26 16:15:55,thunderex.com,Recursive,10.0.0.5,Root/TLD/Authoritative,97.74.85.52,0.1373,0.1373,MISS
+2025-10-26 16:15:55,zamlelova.ru,Recursive,10.0.0.5,Root/TLD/Authoritative,79.174.69.231,1.5948,1.5949,MISS
+2025-10-26 16:15:57,atomicbase.com,Recursive,10.0.0.5,Root/TLD/Authoritative,192.252.149.20,0.0188,0.0189,MISS
+2025-10-26 16:15:57,qdushu.com,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:15:57,raqualia.com,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:15:57,fanzi.pl,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:15:57,womenology.com,Recursive,10.0.0.5,Root/TLD/Authoritative,213.186.33.4,0.0200,0.0200,MISS
+2025-10-26 16:15:57,tonaci.com,Recursive,10.0.0.5,Root/TLD/Authoritative,69.46.47.132,0.0220,0.0220,MISS
+2025-10-26 16:15:57,youngsnetwork.it,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:15:57,gvowebcast.com,Recursive,10.0.0.5,Root/TLD/Authoritative,104.21.83.130,0.0228,0.0228,MISS
+2025-10-26 16:15:57,isatap,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:15:57,isatap,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:15:57,isatap,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:15:57,isatap,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:15:57,aspiringwriter.ca,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:15:57,heygal.net,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:15:57,mpskota.com,Recursive,10.0.0.5,Root/TLD/Authoritative,20.192.98.161,0.0210,0.0211,MISS
+2025-10-26 16:15:57,wpad,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:15:57,wpad,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:15:57,wpad,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:15:57,wpad,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:15:57,ohdev.co.uk,Recursive,10.0.0.5,Root/TLD/Authoritative,51.89.253.246,0.0178,0.0178,MISS
+2025-10-26 16:15:57,topilehtipuu.com,Recursive,10.0.0.5,Root/TLD/Authoritative,103.224.182.253,0.2745,0.2745,MISS
+2025-10-26 16:15:58,thereeftank.com,Recursive,10.0.0.5,Root/TLD/Authoritative,151.101.193.91,0.0226,0.0227,MISS
+2025-10-26 16:15:58,volksschule-neufahrn.de,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:15:58,qingjiaopidaiji.com,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:15:58,jcwcn.com,Recursive,10.0.0.5,Root/TLD/Authoritative,128.14.74.54,0.0163,0.0164,MISS
+2025-10-26 16:15:58,huhgmbh.com,Recursive,10.0.0.5,Root/TLD/Authoritative,54.243.117.197,0.0159,0.0159,MISS
+2025-10-26 16:15:58,redcrosseth.org,Recursive,10.0.0.5,Root/TLD/Authoritative,65.21.72.120,0.0179,0.0179,MISS
+2025-10-26 16:15:58,lookpage.org,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:15:58,mplus.hk,Recursive,10.0.0.5,Root/TLD/Authoritative,159.138.153.43,0.4878,0.4878,MISS
+2025-10-26 16:15:59,sandieskorner.com,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:15:59,sinemagrafik.com,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:15:59,itattoos.org,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:15:59,wpad,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:15:59,wpad,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:15:59,wpad,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:15:59,wpad,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:15:59,wpad,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:15:59,wpad,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:15:59,wpad,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:15:59,wpad,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:15:59,lgmonitorreview.nl,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:15:59,sscw.ee,Recursive,10.0.0.5,Root/TLD/Authoritative,217.146.69.45,0.7186,0.7186,MISS
+2025-10-26 16:16:00,nucre.com,Recursive,10.0.0.5,Root/TLD/Authoritative,185.53.179.170,0.0152,0.0152,MISS
+2025-10-26 16:16:00,cornesoft.com,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:16:00,isatap,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:16:00,isatap,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:16:00,isatap,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:16:00,isatap,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:16:00,mattselznick.com,Recursive,10.0.0.5,Root/TLD/Authoritative,44.245.84.147,0.2802,0.2802,MISS
+2025-10-26 16:16:00,horn-elektronik.com,Recursive,10.0.0.5,Root/TLD/Authoritative,92.43.119.40,0.0169,0.0169,MISS
+2025-10-26 16:16:00,rousing.dk,Recursive,10.0.0.5,Root/TLD/Authoritative,212.237.249.17,0.0163,0.0163,MISS
+2025-10-26 16:16:00,i12.de,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:16:00,casco.com,Recursive,10.0.0.5,Root/TLD/Authoritative,216.150.1.1,0.0213,0.0214,MISS
+2025-10-26 16:16:00,ambassadorsspfhf.org,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:16:01,wpad,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:16:01,wpad,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:16:01,wpad,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:16:01,wpad,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:16:01,capella.edu,Recursive,10.0.0.5,Root/TLD/Authoritative,104.18.41.240,0.0198,0.0198,MISS
+2025-10-26 16:16:01,wpad,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:16:01,wpad,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:16:01,wpad,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:16:01,wpad,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:16:01,wpad,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:16:01,wpad,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:16:01,wpad,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:16:01,wpad,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:16:01,nipslab.org,Recursive,10.0.0.5,Root/TLD/Authoritative,89.46.108.36,0.0147,0.0150,MISS
+2025-10-26 16:16:01,webxtrap.com,Recursive,10.0.0.5,Root/TLD/Authoritative,109.234.165.168,0.0138,0.0139,MISS
+2025-10-26 16:16:01,stopallthathating.com,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:16:01,ovtoc.com,Recursive,10.0.0.5,Root/TLD/Authoritative,64.190.63.222,0.0154,0.0155,MISS
+2025-10-26 16:16:01,vaco.ru,Recursive,10.0.0.5,Root/TLD/Authoritative,81.88.217.58,0.4029,0.4029,MISS
+2025-10-26 16:16:01,ku.edu,Recursive,10.0.0.5,Root/TLD/Authoritative,129.237.135.76,0.2805,0.2806,MISS
+2025-10-26 16:16:02,amedeos.net,Recursive,10.0.0.5,Root/TLD/Authoritative,13.248.243.5,0.0813,0.0814,MISS
+2025-10-26 16:16:02,thankfullyyours.com,Recursive,10.0.0.5,Root/TLD/Authoritative,23.227.38.32,0.0807,0.0808,MISS
+2025-10-26 16:16:02,elettronix.com,Recursive,10.0.0.5,Root/TLD/Authoritative,217.64.201.130,0.0222,0.0222,MISS
+2025-10-26 16:16:02,meintrendyhandy.de,Recursive,10.0.0.5,Root/TLD/Authoritative,94.143.8.110,0.3890,0.3891,MISS
+2025-10-26 16:16:02,a-loud.com,Recursive,10.0.0.5,Root/TLD/Authoritative,183.111.199.180,0.1759,0.1760,MISS
+2025-10-26 16:16:02,hznzcn.com,Recursive,10.0.0.5,Root/TLD/Authoritative,120.55.81.189,0.8876,0.8876,MISS
+2025-10-26 16:16:03,zilch.org,Recursive,10.0.0.5,Root/TLD/Authoritative,104.237.133.18,0.0159,0.0159,MISS
+2025-10-26 16:16:03,metabans.com,Recursive,10.0.0.5,Root/TLD/Authoritative,172.67.162.83,0.0324,0.0324,MISS
+2025-10-26 16:16:03,tretsomshop.nl,Recursive,10.0.0.5,Root/TLD/Authoritative,23.227.38.32,0.2904,0.2904,MISS
+2025-10-26 16:16:04,gba4iosapp.com,Recursive,10.0.0.5,Root/TLD/Authoritative,198.49.23.144,0.0230,0.0230,MISS
+2025-10-26 16:16:04,wpad,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:16:04,wpad,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:16:04,wpad,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
+2025-10-26 16:16:04,wpad,Recursive,10.0.0.5,-,ERROR: Request timed out,0.0000,0.0000,MISS
